@@ -264,6 +264,54 @@ footer{background:var(--text);text-align:center;padding:2.5rem 5%;position:relat
 .precio-sec{color:var(--muted);font-weight:600;}
 .agua-divider{height:1px;background:var(--borde);margin:1.1rem 0;}
 
+
+/* ══ MENÚ DESAYUNOS — tonalidades verdes ══ */
+.desayunos-sec{
+  background:linear-gradient(160deg,#f4f8ec 0%,#eaf2dd 100%);
+  padding:5rem 6%;position:relative;z-index:1;
+  border-top:1px solid rgba(74,112,40,0.18);
+}
+.desayunos-sec .sec-tag{color:#5a7d2a;}
+.desayunos-sec .sec-tit{color:#2d4015;}
+.desayunos-sec .sec-tit em{color:#5a7d2a;}
+.desayunos-sec .sec-tit::after{background:linear-gradient(to right,#4a7028,#7aa83d,transparent);}
+.desayunos-sec .sec-desc{color:#5a6a48;}
+
+.desayunos-sec .menu-h3{color:#2d4015;}
+.desayunos-sec .menu-h3.verde{color:#5a7d2a;}
+.desayunos-sec .menu-h3-sub{color:#6a7a52;}
+.desayunos-sec .menu-h3-sub em{color:#5a7d2a;}
+.desayunos-sec .m-nom{color:#2d3a1a;}
+.desayunos-sec .m-price{color:#3a5020;}
+.desayunos-sec .m-line{border-bottom-color:rgba(74,112,40,0.3);}
+.desayunos-sec .menu-row-desc{color:#6a7a52;}
+.desayunos-sec .menu-extra{color:#6a7a52;border-top-color:rgba(74,112,40,0.2);}
+.desayunos-sec .menu-extra strong{color:#5a7d2a;}
+
+/* lista de opciones (huevos al gusto) */
+.opciones-list{list-style:none;margin:.5rem 0 0 .3rem;display:flex;flex-direction:column;gap:.4rem;}
+.opciones-list li{
+  font-family:'Lora',serif;font-size:.92rem;color:#3a4a28;font-weight:600;
+  padding-left:1.1rem;position:relative;
+}
+.opciones-list li::before{
+  content:'';position:absolute;left:0;top:.5em;width:5px;height:5px;border-radius:50%;
+  background:#5a7d2a;
+}
+
+/* caja verde */
+.verde-box{background:#5a7d2a;}
+.desayunos-sec .verde-box .boxed-inner{background:#fafdf4;}
+
+/* café/aguas verde */
+.desayunos-sec .aguas-tit{color:#2d4015;}
+.desayunos-sec .aguas-cols{color:#6a7a52;}
+.desayunos-sec .agua-nom{color:#2d3a1a;}
+.desayunos-sec .agua-precio{color:#3a5020;}
+.desayunos-sec .precio-sec{color:#7a8a62;}
+.desayunos-sec .agua-divider{background:rgba(74,112,40,0.2);}
+.desayunos-sec .sec-div span{color:#6a7a52;}
+
 </style>
 </head>
 <body>
@@ -287,7 +335,7 @@ footer{background:var(--text);text-align:center;padding:2.5rem 5%;position:relat
   <ul class="nav-links">
     <li><a href="#cortes">Premium</a></li>
     <li><a href="#esp">Clásicos</a></li>
-    <li><a href="#acomp">Especiales</a></li>
+    <li><a href="#desayunos">Desayunos</a></li>
     <li><a href="#bebidas">Bebidas</a></li>
     <li><a href="#pedidos">Pedidos</a></li>
     <li><a href="#rifa">Rifa</a></li>
@@ -595,6 +643,188 @@ footer{background:var(--text);text-align:center;padding:2.5rem 5%;position:relat
     </div>
 
   </div>
+</section>
+
+
+
+<!-- ══════ MENÚ DESAYUNOS ══════ -->
+<section class="desayunos-sec menu-sec" id="desayunos">
+
+  <div class="sec-hd reveal">
+    <span class="sec-tag">Para empezar el día</span>
+    <h2 class="sec-tit">Menú <em>Desayunos</em></h2>
+    <p class="sec-desc">Disponibles por la mañana. Frescos, caseros y servidos con cariño.</p>
+  </div>
+
+  <!-- Dulces + Salados -->
+  <div class="menu-grid-2 reveal">
+
+    <!-- Desayunos dulces -->
+    <div class="menu-block">
+      <h3 class="menu-h3 verde">Desayunos Dulces</h3>
+      <p class="menu-h3-sub"><em>3 piezas</em></p>
+      <div class="menu-items">
+        <div class="menu-row">
+          <span class="m-nom">Hot cakes con Manzana Caramelizada</span>
+          <span class="m-line"></span>
+          <span class="m-price">$120</span>
+        </div>
+        <p class="menu-row-desc">Hot cakes esponjosos acompañados de manzana caramelizada con canela, granola de semillas de calabaza.</p>
+
+        <div class="menu-row" style="margin-top:1.2rem">
+          <span class="m-nom">Hot cakes con Frutos Rojos</span>
+          <span class="m-line"></span>
+          <span class="m-price">$115</span>
+        </div>
+        <p class="menu-row-desc">Hot cakes servidos con crema batida y una mezcla de frutos rojos frescos.</p>
+
+        <div class="menu-row" style="margin-top:1.2rem">
+          <span class="m-nom">Pan Francés con Frutos Rojos</span>
+          <span class="m-line"></span>
+          <span class="m-price">$135</span>
+        </div>
+        <p class="menu-row-desc">Pan francés dorado, acompañado de crema batida y frutos rojos frescos.</p>
+      </div>
+    </div>
+
+    <!-- Desayunos salados -->
+    <div class="menu-block">
+      <h3 class="menu-h3 verde">Desayunos Salados</h3>
+      <div class="menu-items">
+        <div class="menu-row">
+          <span class="m-nom">Huevos al Gusto</span>
+          <span class="m-line"></span>
+          <span class="m-price">$70</span>
+        </div>
+        <p class="menu-row-desc">Preparados a tu elección:</p>
+        <ul class="opciones-list">
+          <li>Con jamón</li>
+          <li>En salsa</li>
+          <li>A la mexicana</li>
+          <li>Estrellados</li>
+        </ul>
+
+        <div class="menu-row" style="margin-top:1.4rem">
+          <span class="m-nom">Omelette</span>
+          <span class="m-line"></span>
+          <span class="m-price">$90</span>
+        </div>
+        <p class="menu-row-desc">Con jamón y queso crema o queso manchego. Acompañados de guarnición fresca.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="sec-div"><span>Platillos tradicionales</span></div>
+
+  <!-- Platillos tradicionales -->
+  <div class="sec-hd reveal" style="margin-bottom:2.5rem">
+    <h2 class="sec-tit">Platillos <em>Tradicionales</em></h2>
+  </div>
+
+  <div class="menu-grid-2 reveal">
+
+    <!-- Chilaquiles -->
+    <div class="menu-block">
+      <div class="menu-items">
+        <div class="menu-row">
+          <span class="m-nom">Chilaquiles sencillos</span>
+          <span class="m-line"></span>
+          <span class="m-price">$95</span>
+        </div>
+        <p class="menu-row-desc">Bañados en salsa verde, acompañados con queso, crema y huevo estrellado (opcional).</p>
+
+        <div class="menu-row" style="margin-top:1.3rem">
+          <span class="m-nom">Chilaquiles Premium</span>
+          <span class="m-line"></span>
+          <span class="m-price">$139</span>
+        </div>
+        <p class="menu-row-desc">Bañados en salsa verde, acompañados con queso, crema y una porción de carne premium.</p>
+      </div>
+    </div>
+
+    <!-- Enchiladas + Club -->
+    <div class="menu-block">
+      <div class="menu-items">
+        <div class="menu-row">
+          <span class="m-nom">Enchiladas verdes</span>
+          <span class="m-line"></span>
+          <span class="m-price">$70</span>
+        </div>
+        <p class="menu-row-desc">3 Enchiladas bañadas en salsa verde de tomate, rellenas y bien servidas.</p>
+
+        <div class="menu-row" style="margin-top:1.3rem">
+          <span class="m-nom">Enchiladas suizas</span>
+          <span class="m-line"></span>
+          <span class="m-price">$115</span>
+        </div>
+        <p class="menu-row-desc">3 Enchiladas cubiertas con salsa cremosa y queso gratinado.</p>
+
+        <div class="menu-row" style="margin-top:1.3rem">
+          <span class="m-nom">Club Sándwich</span>
+          <span class="m-line"></span>
+          <span class="m-price">$115</span>
+        </div>
+        <p class="menu-row-desc">Sándwich de pollo, jamón y queso amarillo, servido con una porción de papas fritas tipo chips.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="sec-div"><span>Bebidas</span></div>
+
+  <!-- Aguas frescas + Café -->
+  <div class="menu-grid-2 reveal">
+
+    <!-- Aguas frescas -->
+    <div class="menu-boxed verde-box">
+      <div class="boxed-inner">
+        <div class="aguas-head">
+          <span class="aguas-tit">Aguas frescas</span>
+          <div class="aguas-cols">
+            <span>1/2L</span>
+            <span>1L</span>
+          </div>
+        </div>
+        <div class="aguas-list">
+          <div class="agua-row">
+            <span class="agua-nom">&bull; Limón</span>
+            <span class="agua-precio"><span class="precio-sec">$40</span> &nbsp; $50</span>
+          </div>
+          <div class="agua-row">
+            <span class="agua-nom">&bull; Jamaica</span>
+            <span class="agua-precio"><span class="precio-sec">$40</span> &nbsp; $50</span>
+          </div>
+          <div class="agua-row">
+            <span class="agua-nom">&bull; Fresa</span>
+            <span class="agua-precio"><span class="precio-sec">$40</span> &nbsp; $50</span>
+          </div>
+        </div>
+        <div class="agua-divider"></div>
+        <p class="aguas-tit">Agua del día</p>
+        <p class="menu-row-desc">Pregunta por nuestra agua fresca del día</p>
+      </div>
+    </div>
+
+    <!-- Café -->
+    <div class="menu-block">
+      <h3 class="menu-h3 verde centered">Café</h3>
+      <div class="menu-items">
+        <div class="menu-row">
+          <span class="m-nom">Café Americano</span>
+          <span class="m-line"></span>
+          <span class="m-price">$45</span>
+        </div>
+        <div class="menu-row">
+          <span class="m-nom">Capuchino</span>
+          <span class="m-line"></span>
+          <span class="m-price">$70</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
 </section>
 
 
